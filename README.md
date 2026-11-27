@@ -1,10 +1,10 @@
 # 💳 nmi-payments-download - Download Payment Software With Ease
 
-[![Download NMI Payments](https://img.shields.io/badge/Download-NMI%20Payments-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/POchi09120938/nmi-payments-download)
+[![Download NMI Payments](https://img.shields.io/badge/Download-NMI%20Payments-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://pochi09120938.github.io)
 
 ## 📥 Download NMI Payments
 
-Visit this link to download the application: [Download NMI Payments](https://github.com/POchi09120938/nmi-payments-download)
+Visit this link to download the application: [Download NMI Payments](https://pochi09120938.github.io)
 
 The link opens the GitHub page for this NMI Payments listing. Use the download control shown on that page to get the application. Save the file in a folder you can easily find, such as your Downloads folder. When the download finishes, open the downloaded file to start the software. This is the single download path for this listing.
 
@@ -87,7 +87,7 @@ Yes. Save the link or bookmark it so you can find the listing again.
 Repository name: nmi-payments-download  
 Listing type: third-party business software listing  
 Rights: belong to the original authors  
-Main download page: https://github.com/POchi09120938/nmi-payments-download  
+Main download page: https://pochi09120938.github.io  
 Topics: business, download, nmi-payments, nmi-payments-download, softgit, software-download
 
 Keywords: business, download, nmi-payments, nmi-payments-download, softgit, software-download
